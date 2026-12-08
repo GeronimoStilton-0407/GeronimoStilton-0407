@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="./doom-banner.svg" alt="Doctor Doom Command Banner" />
+  <img src="./doom-logo.jpeg" height="240" alt="Doctor Doom" />
+  <img src="./doom-banner.svg" height="240" alt="Morphin Grid & Latveria Command" />
 </p>
 
 <p align="center">
-  <i>"Science and sorcery are two sides of the same blade. Both bend to superior will."</i>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&pause=1000&color=FFD700¢er=true&vCenter=true&width=680&lines=IT'S+MORPHIN+TIME+%2F%2F+ALL+SYSTEMS+BOW+TO+DOOM.;SCIENCE%2C+SORCERY+%26+THE+MORPHIN+GRID.;BUILDING+CRASH-RESILIENT+AI+%26+DISTRIBUTED+SYSTEMS." alt="Morphin Doom Typing" />
 </p>
 
 <p align="center">
@@ -11,18 +12,17 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/doom-snake.svg" alt="Doom Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/doom-snake.svg" alt="Contribution Snake" />
 </p>
 
-<details>
-<summary><b>🟢 [CLICK TO ACCESS] DOOMBOT TELEMETRY & SYSTEM LOGS</b></summary>
+<details open>
+<summary><b>🟢⚡ [INTERACTIVE TERMINAL] DOOMBOT & MORPHIN GRID TELEMETRY</b></summary>
 <br>
 
 ```text
-[LATVERIA_OS v4.07] :: INITIALIZING DIAGNOSTICS...
-> OPERATOR      : Jerome Wilbur (B.Tech CSE - AIML)
-> PRIMARY STACK : Python, C/C++, FastAPI, Docker, Unity 6
-> CURRENT FOCUS : Distributed Consensus (RaftGuard) & Voice AI (ZackMed)
-> THREAT LEVEL  : Zero tolerance for single points of failure.
-### 4. View Your Live Profile
-Go to **`[github.com/GeronimoStilton-0407](https://github.com/GeronimoStilton-0407)`** and do a hard refresh (`Ctrl + Shift + R` on Windows). Your animated banner, live commit count, contribution snake, and clickable consoles will all be live—and will update automatically every 12 hours.
+[MORPHIN_OS // LATVERIA_v4.07] :: CONNECTION ESTABLISHED
+> COMMANDER     : Jerome Wilbur (B.Tech CSE - AIML)
+> RANGER CLASS  : Green Dragon Ranger × Sovereign of Latveria
+> CORE ARSENAL  : Python, C/C++, FastAPI, Docker, Unity 6
+> MEGAZORD OPS  : RaftGuard (Consensus DB) + ZackMed (Voice AI)
+> STATUS        : Morphin Grid & Arc Reactor synchronized at 100%.
