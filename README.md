@@ -32,5 +32,5 @@
 </p>
 
 <p align="center">
-  <img src="./vice-missions.svg" alt="Vice City Story Mode Missions" />
+  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/pacman-contribution-graph-dark.svg" alt="Vice City Pac-Man Contribution Graph" />
 </p>
