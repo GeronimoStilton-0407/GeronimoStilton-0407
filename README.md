@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/vice-snake.svg" alt="Vice City Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/pacman-contribution-graph-dark.svg" alt="Vice City Pac-Man Contribution Graph" />
 </p>
 
 <details open>
