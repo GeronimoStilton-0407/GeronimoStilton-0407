@@ -1,4 +1,4 @@
-name: Generate Vice City Pac-Man
+name: Vice City Profile Automation
 
 on:
   schedule:
@@ -9,17 +9,40 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  update-vice-city:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Pac-Man Contribution Graph
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Update Wanted Level & Cash HUD
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python update_wanted_level.py
+
+      - name: Commit updated Banner
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add vice-banner.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Vice City Wanted Level" && git push)
+
+      - name: Generate Vice City Pac-Man Graph
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           theme: github-dark
 
-      - name: Push to output branch
+      - name: Push Pac-Man SVG to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
