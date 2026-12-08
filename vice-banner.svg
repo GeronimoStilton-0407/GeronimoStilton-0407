@@ -60,4 +60,21 @@
   </g>
 
   <g transform="translate(650, 26)">
-    
+    <polygon id="star1" points="12,0 15,8 24,8 17,13 19,22 12,17 5,22 7,13 0,8 9,8" fill="#ffbe0b">
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.4s" repeatCount="indefinite" />
+    </polygon>
+    <polygon id="star2" points="42,0 45,8 54,8 47,13 49,22 42,17 35,22 37,13 30,8 39,8" fill="#ffbe0b">
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.4s" repeatCount="indefinite" />
+    </polygon>
+    <polygon id="star3" points="72,0 75,8 84,8 77,13 79,22 72,17 65,22 67,13 60,8 69,8" fill="#ffbe0b">
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.4s" repeatCount="indefinite" />
+    </polygon>
+    <polygon id="star4" points="102,0 105,8 114,8 107,13 109,22 102,17 95,22 97,13 90,8 99,8" fill="#4a3b5c" />
+    <polygon id="star5" points="132,0 135,8 144,8 137,13 139,22 132,17 125,22 127,13 120,8 129,8" fill="#4a3b5c" />
+  </g>
+
+  <text x="802" y="72" text-anchor="end" fill="#38b000" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="1">$00,014,200</text>
+  <text x="34" y="68" fill="#00f5d4" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="3.5">WELCOME TO LEONIDA // VICE CITY NETWORK</text>
+  <text x="32" y="134" fill="#ffffff" font-family="Impact, &#39;Arial Black&#39;, sans-serif" font-size="52" letter-spacing="3">JEROME WILBUR</text>
+  <text x="34" y="172" fill="#ffbe0b" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="2.5">ASPIRING AI DEVELOPER</text>
+</svg>
