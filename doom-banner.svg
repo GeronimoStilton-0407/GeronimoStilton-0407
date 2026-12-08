@@ -1,30 +1,77 @@
-<svg width="620" height="220" viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="230" viewBox="0 0 850 230" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="doomBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050a07" />
-      <stop offset="50%" stop-color="#0e2116" />
-      <stop offset="100%" stop-color="#050806" />
+      <stop offset="0%" stop-color="#070e0a" />
+      <stop offset="50%" stop-color="#102418" />
+      <stop offset="100%" stop-color="#060a08" />
     </linearGradient>
     <linearGradient id="steelBorder" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2ea043" />
-      <stop offset="50%" stop-color="#9aa8a1" />
+      <stop offset="50%" stop-color="#ffd700" />
       <stop offset="100%" stop-color="#2ea043" />
     </linearGradient>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0" />
+      <stop offset="50%" stop-color="#3fb950" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect x="6" y="6" width="838" height="218" rx="9" />
+    </clipPath>
   </defs>
 
   
-  <rect x="4" y="4" width="612" height="212" rx="10" fill="url(#doomBg)" stroke="url(#steelBorder)" stroke-width="2.5" />
-  <rect x="12" y="12" width="596" height="196" rx="6" fill="none" stroke="#1f4d32" stroke-width="1" stroke-dasharray="6,4" />
+  <rect x="4" y="4" width="842" height="222" rx="10" fill="url(#doomBg)" stroke="url(#steelBorder)" stroke-width="2.5" />
+
+  <g clip-path="url(#bannerClip)">
+    
+    <rect x="-150" y="6" width="150" height="218" fill="url(#scanSweep)">
+      <animate attributeName="x" from="-150" to="900" dur="5s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <circle cx="240" cy="220" r="2" fill="#ffd700">
+      <animate attributeName="cy" values="225;15" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="520" cy="220" r="2.5" fill="#56d364">
+      <animate attributeName="cy" values="225;20" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0" dur="5.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="710" cy="220" r="1.8" fill="#ffd700">
+      <animate attributeName="cy" values="225;30" dur="3.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
 
   
-  <text x="32" y="68" fill="#56d364" font-family="monospace" font-size="13" letter-spacing="3.5">SOVEREIGN SYSTEMS // LATVERIA TECH</text>
-  <text x="32" y="116" fill="#e6edf3" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="2">JEROME WILBUR</text>
-  <text x="32" y="150" fill="#9aa8a1" font-family="monospace" font-size="14" letter-spacing="1.2">ARCHITECTING FAULT-TOLERANT &amp; AUTONOMOUS AI</text>
+  <g transform="translate(95, 115)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#ffd700" stroke-width="1" stroke-dasharray="8,6" opacity="0.7">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="24s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="14,6">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="16s" repeatCount="indefinite" />
+    </circle>
+    
+    <polygon points="0,-36 31,18 -31,18" fill="none" stroke="#ffd700" stroke-width="1.5" opacity="0.85" />
+    <polygon points="0,36 31,-18 -31,-18" fill="none" stroke="#56d364" stroke-width="1.5" opacity="0.85" />
+    <circle cx="0" cy="0" r="12" fill="#122b1c" stroke="#ffd700" stroke-width="2">
+      <animate attributeName="r" values="11;14;11" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
 
   
-  <rect x="32" y="168" width="340" height="24" rx="4" fill="#142e1f" stroke="#2ea043" stroke-width="1" />
-  <circle cx="48" cy="180" r="4" fill="#3fb950">
-    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+  <text x="185" y="68" fill="#56d364" font-family="monospace" font-size="13" letter-spacing="3.5">SOVEREIGN SYSTEMS // LATVERIA COMMAND</text>
+  <text x="185" y="116" fill="#e6edf3" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="2">JEROME WILBUR</text>
+  <text x="185" y="150" fill="#9aa8a1" font-family="monospace" font-size="14" letter-spacing="1.2">ARCHITECTING FAULT-TOLERANT &amp; AUTONOMOUS AI</text>
+  <rect x="612" y="137" width="8" height="15" fill="#56d364">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="185" y="170" width="340" height="24" rx="4" fill="#142e1f" stroke="#2ea043" stroke-width="1" />
+  <circle cx="201" cy="182" r="4" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite" />
   </circle>
-  <text x="61" y="184" fill="#7ee787" font-family="monospace" font-size="12">DIRECTIVE: ALL SYSTEMS OPERATIONAL</text>
+  <text x="214" y="186" fill="#7ee787" font-family="monospace" font-size="12">DIRECTIVE: ALL SYSTEMS OPERATIONAL</text>
 </svg>
