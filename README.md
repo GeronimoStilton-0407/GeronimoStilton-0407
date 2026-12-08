@@ -3,7 +3,14 @@
 </p>
 
 <h3 align="center">🌴 Aspiring AI Developer • Distributed Systems & Autonomous Intelligence 🌴</h3>
+### 🌴🕹️ Story Mode: Current Career Missions
 
+| Mission | Objective | Status |
+| :--- | :--- | :--- |
+| **MAIN STORY: AI & ML Mastery** | Building production-grade LLM agents, RAG pipelines, and distributed backend systems. | 🟡 `IN PROGRESS` |
+| **HEIST I: Consensus & Resilience** | Proving crash-resilient distributed storage with ML-driven gray-failure prediction (`RaftGuard`). | 🟢 `PASSED` |
+| **HEIST II: Autonomous Voice Ops** | Deploying low-latency wake-word healthcare assistants (`ZackMed`). | 🟢 `PASSED` |
+| **SIDE MISSION: Open Source & Hackathons** | Shipping rapid prototypes, collaborating with builders, and leveling up system design. | 🔥 `ACTIVE` |
 <p align="center">
   <i>"Welcome to Leonida. Out here, autonomous systems run the streets."</i>
 </p>
