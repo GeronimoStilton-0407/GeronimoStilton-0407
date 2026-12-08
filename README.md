@@ -2,7 +2,6 @@
   <img src="./vice-banner.svg" alt="GTA VI Vice City Banner" />
 </p>
 
-<h3 align="center">🌴 Aspiring AI Developer • Distributed Systems & Autonomous Intelligence 🌴</h3>
 ### 🌴🕹️ Story Mode: Current Career Missions
 
 | Mission | Objective | Status |
@@ -11,6 +10,7 @@
 | **HEIST I: Consensus & Resilience** | Proving crash-resilient distributed storage with ML-driven gray-failure prediction (`RaftGuard`). | 🟢 `PASSED` |
 | **HEIST II: Autonomous Voice Ops** | Deploying low-latency wake-word healthcare assistants (`ZackMed`). | 🟢 `PASSED` |
 | **SIDE MISSION: Open Source & Hackathons** | Shipping rapid prototypes, collaborating with builders, and leveling up system design. | 🔥 `ACTIVE` |
+
 <p align="center">
   <i>"Welcome to Leonida. Out here, autonomous systems run the streets."</i>
 </p>
@@ -23,8 +23,8 @@
 
 | Repository | Stack | Mission Briefing |
 | :--- | :--- | :--- |
-| **[RaftGuard](https://github.com/GeronimoStilton-0407/RaftGuard-Building-and-Proving-a-Crash-Resilient-Consensus-Database)** | `Python` `Distributed Systems` `ML` | Crash-resilient Raft consensus key-value database with automated fault injection and ML gray-failure prediction. |
-| **[ZackMed](https://github.com/GeronimoStilton-0407/zackmed-)** | `Python` `FastAPI` `Docker` `Voice AI` | Voice-first autonomous pharmacy ordering assistant with wake-word detection and local pharmacy lookup. |
+| **[RaftGuard](https://github.com/GeronimoStilton-0407/RaftGuard-Building-and-Proving-a-Crash-Resilient-Consensus-Database)** | `Python` `Distributed Systems` `ML` | Crash-resilient Raft consensus ke[...]
+| **[ZackMed](https://github.com/GeronimoStilton-0407/zackmed-)** | `Python` `FastAPI` `Docker` `Voice AI` | Voice-first autonomous pharmacy ordering assistant with wake-word detection and local pharm[...]
 | **[Quantum-Campus](https://github.com/GeronimoStilton-0407/Quantum-Campus)** | `Python` `AI / Analytics` | Intelligent campus simulation, resource optimization, and predictive modeling platform. |
 
 <p align="center">
@@ -52,3 +52,4 @@
 > TURF          : Artificial Intelligence, Distributed Systems & Full-Stack Prototypes
 > KNOWN HEISTS  : RaftGuard, ZackMed, Quantum-Campus
 > HEAT STATUS   : Wanted stars dynamically scale with 14-day commit activity.
+```
