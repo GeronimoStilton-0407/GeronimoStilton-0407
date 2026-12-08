@@ -1,28 +1,47 @@
 <p align="center">
-  <img src="./doom-logo.jpeg" height="240" alt="Doctor Doom" />
-  <img src="./doom-banner.svg" height="240" alt="Morphin Grid & Latveria Command" />
+  <img src="./vice-banner.svg" alt="GTA VI Vice City Banner" />
+</p>
+
+<h3 align="center">🌴 Aspiring AI Developer • Distributed Systems & Autonomous Intelligence 🌴</h3>
+
+<p align="center">
+  <i>"Welcome to Silicon Valley. Out here, autonomous systems run the streets."</i>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&pause=1000&color=FFD700¢er=true&vCenter=true&width=680&lines=IT'S+MORPHIN+TIME+%2F%2F+ALL+SYSTEMS+BOW+TO+DOOM.;SCIENCE%2C+SORCERY+%26+THE+MORPHIN+GRID.;BUILDING+CRASH-RESILIENT+AI+%26+DISTRIBUTED+SYSTEMS." alt="Morphin Doom Typing" />
+  <img src="./vice-divider.svg" alt="Vice City Divider" />
+</p>
+
+### 💼 Featured Repositories (Vice City Syndicate)
+
+| Repository | Stack | Mission Briefing |
+| :--- | :--- | :--- |
+| **[RaftGuard](https://github.com/GeronimoStilton-0407/RaftGuard-Building-and-Proving-a-Crash-Resilient-Consensus-Database)** | `Python` `Distributed Systems` `ML` | Crash-resilient Raft consensus key-value database with automated fault injection and ML gray-failure prediction. |
+| **[ZackMed](https://github.com/GeronimoStilton-0407/zackmed-)** | `Python` `FastAPI` `Docker` `Voice AI` | Voice-first autonomous pharmacy ordering assistant with wake-word detection and local pharmacy lookup. |
+| **[Quantum-Campus](https://github.com/GeronimoStilton-0407/Quantum-Campus)** | `Python` `AI / Analytics` | Intelligent campus simulation, resource optimization, and predictive modeling platform. |
+
+<p align="center">
+  <a href="https://github.com/GeronimoStilton-0407?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-140726?style=for-the-badge&logo=github&logoColor=00f5d4" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./doom-divider.svg" alt="Divider" />
+  <img src="./vice-divider.svg" alt="Vice City Divider" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/doom-snake.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/GeronimoStilton-0407/GeronimoStilton-0407/output/vice-snake.svg" alt="Vice City Contribution Snake" />
 </p>
 
 <details open>
-<summary><b>🟢⚡ [INTERACTIVE TERMINAL] DOOMBOT & MORPHIN GRID TELEMETRY</b></summary>
+<summary><b>🌴🚔 [LEONIDA POLICE SCANNER] LIVE OPERATOR DOSSIER</b></summary>
 <br>
 
 ```text
-[MORPHIN_OS // LATVERIA_v4.07] :: CONNECTION ESTABLISHED
-> COMMANDER     : Jerome Wilbur (B.Tech CSE - AIML)
-> RANGER CLASS  : Green Dragon Ranger × Sovereign of Latveria
-> CORE ARSENAL  : Python, C/C++, FastAPI, Docker, Unity 6
-> MEGAZORD OPS  : RaftGuard (Consensus DB) + ZackMed (Voice AI)
-> STATUS        : Morphin Grid & Arc Reactor synchronized at 100%.
+[VICE_CITY_PD // LEONIDA_DB_v6.0] :: RECORD ACCESSED
+> OPERATOR      : Jerome Wilbur (B.Tech CSE - AIML)
+> ROLE          : Aspiring AI Developer
+> TURF          : Artificial Intelligence, Distributed Systems & Full-Stack Prototypes
+> KNOWN HEISTS  : RaftGuard, ZackMed, Quantum-Campus
+> HEAT STATUS   : Wanted stars dynamically scale with 14-day commit activity.
