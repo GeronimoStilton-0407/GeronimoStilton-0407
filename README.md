@@ -1,8 +1,10 @@
 <p align="center">
   <img src="./vice-banner.svg" alt="GTA VI Vice City Banner" />
-
-<img src="./vice-missions.svg" ... />
+  <p align="center">
+  <img src="./vice-missions.svg" alt="Vice City Story Mode Missions" />
 </p>
+
+
 <h3 align="center">🌴 Aspiring AI Developer • Distributed Systems & Autonomous Intelligence 🌴</h3>
 
 <p align="center">
