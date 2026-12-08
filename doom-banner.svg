@@ -1,0 +1,30 @@
+<svg width="620" height="220" viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="doomBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a07" />
+      <stop offset="50%" stop-color="#0e2116" />
+      <stop offset="100%" stop-color="#050806" />
+    </linearGradient>
+    <linearGradient id="steelBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2ea043" />
+      <stop offset="50%" stop-color="#9aa8a1" />
+      <stop offset="100%" stop-color="#2ea043" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="4" y="4" width="612" height="212" rx="10" fill="url(#doomBg)" stroke="url(#steelBorder)" stroke-width="2.5" />
+  <rect x="12" y="12" width="596" height="196" rx="6" fill="none" stroke="#1f4d32" stroke-width="1" stroke-dasharray="6,4" />
+
+  
+  <text x="32" y="68" fill="#56d364" font-family="monospace" font-size="13" letter-spacing="3.5">SOVEREIGN SYSTEMS // LATVERIA TECH</text>
+  <text x="32" y="116" fill="#e6edf3" font-family="Georgia, serif" font-size="38" font-weight="bold" letter-spacing="2">JEROME WILBUR</text>
+  <text x="32" y="150" fill="#9aa8a1" font-family="monospace" font-size="14" letter-spacing="1.2">ARCHITECTING FAULT-TOLERANT &amp; AUTONOMOUS AI</text>
+
+  
+  <rect x="32" y="168" width="340" height="24" rx="4" fill="#142e1f" stroke="#2ea043" stroke-width="1" />
+  <circle cx="48" cy="180" r="4" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="61" y="184" fill="#7ee787" font-family="monospace" font-size="12">DIRECTIVE: ALL SYSTEMS OPERATIONAL</text>
+</svg>
