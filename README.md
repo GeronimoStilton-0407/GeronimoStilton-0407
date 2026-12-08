@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./vice-banner.svg" alt="GTA VI Vice City Banner" />
+  <a href="https://github.com/GeronimoStilton-0407?tab=repositories" title="Inspect All Vice City Operations">
+    <img src="./vice-divider.svg" alt="Vice City Animated Divider" />
+  </a>
 </p>
 
 <h3 align="center">🌴 Aspiring AI Developer • Distributed Systems & Autonomous Intelligence 🌴</h3>
